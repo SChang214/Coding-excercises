@@ -2,4 +2,4 @@
 
  project(MyProject)
 
- add_executable(Excercise.cpp)
+ add_executable(Excercise.cpp, main.cpp)
